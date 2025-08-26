@@ -1,0 +1,177 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta name="description" content="Scoopity - Ice cream made with Khaand. A healthier, tastier way to enjoy your favorite frozen treat. Order online today!">
+<meta name="keywords" content="Scoopity, Khaand Ice Cream, Healthy Ice Cream, Organic Ice Cream, Natural Sweetener Ice Cream, Best Ice Cream in India">
+<meta name="author" content="Scoopity">
+<title>Scoopity | Khaand Ice Cream</title>
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/script.js"></script>
+</head>
+<body>
+     <header>
+    <div class="logo">🍨 Scoopity</div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ <!-- <section class="hero">
+    <h1>Our Flavors</h1>
+    <p>Made with ❤️ and <strong>Khaand</strong> – the sweet touch of nature!</p>
+  </section> -->
+
+  
+    
+     <section class="hero">
+    <h1>Our Products</h1>
+    <p>Indulge in Scoopity's premium ice creams, toppings & accessories - all sweetened with ❤️ and <strong>Khaand</strong>.</p>
+  </section>
+
+  <section class="products">
+    <!-- Nutty Crunch -->
+    <div class="product-card">
+  <img src="9257a3_fd5cea6d0c5442e39f9a1ab5512516d1~mv2.png" alt="Nutty Crunch Topping">
+  <div class="product-info">
+    <h3>Nutty Crunch</h3>
+    <p class="desc">A blend of assorted nuts to add a crunchy texture to your ice cream.</p>
+    <p class="price">₹150</p>
+    <p class="stock">✅ In Stock</p>
+    <div class="actions">
+      <label for="qty1">Qty:</label>
+      <input type="number" id="qty1" value="1" min="1">
+      <button onclick="addToCart('Nutty Crunch', 150, document.getElementById('qty1').value)">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+    <!-- Caramel Drizzle -->
+    <div class="product-card">
+  <img src="your-image-file.png" alt="Choco Bliss">
+  <div class="product-info">
+    <h3>Choco Bliss</h3>
+    <p class="description">Rich chocolate ice cream topped with cocoa drizzle for true chocoholics.</p>
+    <p class="price">₹200</p>
+    <p class="status">✅ In Stock</p>
+    <div class="actions">
+      <label for="qty2">Qty:</label>
+      <input type="number" id="qty2" value="1" min="1">
+      <button class="add-btn" onclick="addToCart('Choco Bliss', 200, document.getElementById('qty2').value)">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+    <!-- Deluxe Scoop -->
+    <div class="product-card">
+  <img src="your-image-file2.png" alt="Berry Burst">
+  <div class="product-info">
+    <h3>Berry Burst</h3>
+    <p class="description">A refreshing mix of strawberries, blueberries, and raspberries with creamy goodness.</p>
+    <p class="price">₹180</p>
+    <p class="status">✅ In Stock</p>
+    <div class="actions">
+      <label for="qty3">Qty:</label>
+      <input type="number" id="qty3" value="1" min="1">
+      <button class="add-btn" onclick="addToCart('Berry Burst', 180, document.getElementById('qty3').value)">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+    <!-- Khaand Ice Cream Delight -->
+    <!-- <div class="product-card">
+      <img src="9257a3_82390cc878c44ca4a3a66e47e4a9e81d~mv2.png" alt="Khaand Ice Cream Delight">
+      <h3>Khaand Ice Cream Delight</h3>
+      <p>A creamy ice cream made with Khaand, offering a unique sweet flavor.</p>
+      <p><strong>₹250</strong></p>
+      <p>Available in Sizes: Small | Medium | Large</p>
+      <p>Status: In Stock</p>
+       <label for="qty1">Quantity:</label>
+        <input type="number" id="qty1" value="1" min="1">
+        <button onclick="addToCart('Mango Delight', 150, document.getElementById('qty1').value)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+      <img src="9257a3_1ea9d89dbf9b443dbdfac12267ad0dc7~mv2.png" alt="Fruit Fusion Ice Cream">
+      <h3>Fruit Fusion Ice Cream</h3>
+      <p>Delicious ice cream blended with real fruit and sweetened with Khaand.</p>
+      <p><strong>₹300</strong></p>
+      <p>Available Flavors: Mango | Strawberry | Mixed Berry</p>
+      <p>Status: In Stock</p>
+       <label for="qty1">Quantity:</label>
+        <input type="number" id="qty1" value="1" min="1">
+        <button onclick="addToCart('Mango Delight', 150, document.getElementById('qty1').value)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+      <img src="9257a3_74babcc84287471abc197b5d2af8220f~mv2.png" alt="Chocolate Khaand Indulgence">
+      <h3>Chocolate Khaand Indulgence</h3>
+      <p>Rich chocolate ice cream made with Khaand for a guilt-free treat.</p>
+      <p><strong>₹280</strong></p>
+      <p>Status: In Stock</p>
+       <label for="qty1">Quantity:</label>
+        <input type="number" id="qty1" value="1" min="1">
+        <button onclick="addToCart('Mango Delight', 150, document.getElementById('qty1').value)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="mango.jpg" alt="Mango Khaand Ice Cream">
+      <h3>Mango Magic</h3>
+      <p>Fresh Alphonso mangoes blended with natural Khaand.</p>
+       <p><strong>₹280</strong></p>
+      <p>Status: In Stock</p>
+       <label for="qty1">Quantity:</label>
+        <input type="number" id="qty1" value="1" min="1">
+        <button onclick="addToCart('Mango Delight', 150, document.getElementById('qty1').value)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="chocolate.jpg" alt="Chocolate Khaand Ice Cream">
+      <h3>Choco Bliss</h3>
+      <p>Rich cocoa swirls sweetened naturally for guilt-free joy.</p>
+       <p><strong>₹240</strong></p>
+      <p>Status: In Stock</p>
+       <label for="qty1">Quantity:</label>
+        <input type="number" id="qty1" value="1" min="1">
+        <button onclick="addToCart('Mango Delight', 150, document.getElementById('qty1').value)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="strawberry.jpg" alt="Strawberry Khaand Ice Cream">
+      <h3>Berry Love</h3>
+      <p>Juicy strawberries meet creamy Khaand sweetness.</p>
+       <p><strong>₹380</strong></p>
+      <p>Status: In Stock</p>
+       <label for="qty1">Quantity:</label>
+        <input type="number" id="qty1" value="1" min="1">
+        <button onclick="addToCart('Mango Delight', 150, document.getElementById('qty1').value)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="pistachio.jpg" alt="Pistachio Khaand Ice Cream">
+      <h3>Nutty Delight</h3>
+      <p>Crunchy pistachios with Scoopity’s special touch.</p>
+       <p><strong>₹280</strong></p>
+      <p>Status: In Stock</p>
+       <label for="qty1">Quantity:</label>
+        <input type="number" id="qty1" value="1" min="1">
+        <button onclick="addToCart('Mango Delight', 150, document.getElementById('qty1').value)">Add to Cart</button>
+    </div> -->
+  </section>
+  
+   <!-- Footer -->
+  <footer>
+    <p>© 2025 Scoopity | Made with ❤️ and Khaand</p>
+    <div class="social-links">
+      <a href="https://instagram.com" target="_blank">Instagram</a> |
+      <a href="https://twitter.com" target="_blank">Twitter</a>
+    </div>
+  </footer>
+</body>
+</html>

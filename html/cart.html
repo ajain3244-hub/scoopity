@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Your Cart - Scoopity Ice Cream">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scoopity - Your Cart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">🍦 Scoopity</h1>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+   <main class="cart-container">
+    <h2>Your Cart</h2>
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-summary">
+      <h3 id="total">Total: ₹0</h3>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Scoopity Ice Cream</p>
+  </footer>
+
+  <script>
+    // let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    function renderCart() {
+      let cartDiv = document.getElementById("cart-items");
+      let total = 0;
+      cartDiv.innerHTML = "";
+
+      if (cart.length === 0) {
+        cartDiv.innerHTML = "<p class='empty-msg'>🛒 Your cart is empty. Start adding some delicious scoops!</p>";
+        document.getElementById("total").textContent = "Total: ₹0";
+        return;
+      }
+
+      cart.forEach((item, index) => {
+        let itemTotal = item.price * item.quantity;
+        total += itemTotal;
+
+        cartDiv.innerHTML += `
+          <div class="cart-item">
+            <div class="item-info">
+              <h4>${item.name}</h4>
+              <p>${item.quantity} x ₹${item.price} = <strong>₹${itemTotal}</strong></p>
+            </div>
+            <button class="remove-btn" onclick="removeItem(${index})">Remove</button>
+          </div>
+        `;
+      });
+
+      document.getElementById("total").textContent = "Total: ₹" + total;
+    }
+
+     function removeItem(index) {
+      cart.splice(index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      renderCart();
+    }
+
+    renderCart();
+  </script>
+</body>
+</html>
